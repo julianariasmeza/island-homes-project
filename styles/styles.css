@@ -1,0 +1,228 @@
+/* --------- VARIABLES --------- */
+:root {
+  --blue-main: #0284c7;
+  --blue-dark: #0369a1;
+  --blue-light: #e0f2fe;
+  --sand: #fef3c7;
+  --bg-main: #f3f4f6;
+  --text-main: #111827;
+  --text-muted: #6b7280;
+  --radius-card: 16px;
+  --shadow-card: 0 10px 25px rgba(15, 23, 42, 0.1);
+  --max-width: 980px;
+}
+
+/* --------- BASE --------- */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    sans-serif;
+}
+
+body {
+  background: radial-gradient(circle at top, #dbeafe, var(--bg-main));
+  color: var(--text-main);
+}
+
+/* --------- HEADER & NAV --------- */
+header {
+  background: linear-gradient(135deg, var(--blue-main), var(--blue-dark));
+  color: #ffffff;
+  padding: 1rem 1.25rem;
+}
+
+header h1 {
+  max-width: var(--max-width);
+  margin: 0 auto 0.35rem auto;
+  font-size: 1.8rem;
+}
+
+nav {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+nav a {
+  color: #e0f2fe;
+  text-decoration: none;
+  font-size: 0.95rem;
+  padding: 0.25rem 0.9rem;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.5);
+}
+
+nav a:hover {
+  background: rgba(255, 255, 255, 0.12);
+}
+
+/* --------- LAYOUT PRINCIPAL --------- */
+main {
+  max-width: var(--max-width);
+  margin: 2rem auto 3rem auto;
+  padding: 0 1.25rem;
+}
+
+.card {
+  background: #ffffff;
+  border-radius: var(--radius-card);
+  box-shadow: var(--shadow-card);
+  padding: 1.75rem 1.8rem 2rem;
+  margin-bottom: 1.6rem;
+}
+
+.card-header {
+  margin-bottom: 0.9rem;
+}
+
+.card-header h2 {
+  font-size: 1.5rem;
+  margin-bottom: 0.25rem;
+}
+
+.card-header p.subtitle {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+}
+
+/* --------- TEXTO --------- */
+p {
+  margin-bottom: 0.85rem;
+  line-height: 1.7;
+  font-size: 0.97rem;
+}
+
+ul {
+  margin-left: 1.3rem;
+  margin-bottom: 0.85rem;
+  font-size: 0.95rem;
+}
+
+.highlight-tag {
+  display: inline-block;
+  font-size: 0.78rem;
+  padding: 0.12rem 0.6rem;
+  border-radius: 999px;
+  background: var(--blue-light);
+  color: var(--blue-dark);
+  margin-right: 0.3rem;
+  margin-bottom: 0.3rem;
+}
+
+.purpose {
+  text-decoration: underline;
+  font-weight: 500;
+}
+
+/* --------- AVATAR --------- */
+.avatar-box {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1.3rem;
+}
+
+.avatar {
+  width: 120px;
+  height: 120px;
+  border-radius: 999px;
+  object-fit: cover;
+  border: 3px solid var(--blue-main);
+  background: linear-gradient(135deg, var(--blue-main), var(--sand));
+}
+
+/* --------- GALERÍA --------- */
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.5rem;
+  margin-top: 1rem;
+}
+
+.gallery-card {
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: var(--shadow-card);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.gallery-card img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+}
+
+.gallery-card h4 {
+  margin: 0.8rem 0.9rem 0.25rem;
+  font-size: 1rem;
+}
+
+.gallery-card p {
+  margin: 0 0.9rem 0.9rem;
+  font-size: 0.9rem;
+  color: var(--text-muted);
+}
+
+/* --------- FOOTER --------- */
+footer {
+  text-align: center;
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  margin-bottom: 1.5rem;
+}
+.hero-figure {
+  margin: 0 0 1.2rem 0;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: var(--shadow-card);
+  background: #000;
+}
+
+.hero-figure img {
+  width: 100%;
+  height: 210px;
+  object-fit: cover;
+  display: block;
+  opacity: 0.96;
+}
+
+.hero-figure figcaption {
+  padding: 0.45rem 0.9rem 0.7rem;
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  background: #ffffff;
+}
+
+/* Fila de íconos de la parte inferior */
+.icon-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 0.75rem;
+  margin-top: 1.2rem;
+}
+
+.icon-card {
+  background: var(--blue-light);
+  border-radius: 999px;
+  padding: 0.4rem 0.7rem;
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.icon-emoji {
+  font-size: 1.1rem;
+}
+
+.icon-card p {
+  margin: 0;
+  font-size: 0.85rem;
+  color: var(--blue-dark);
+}
+

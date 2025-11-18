@@ -1,0 +1,34 @@
+{
+  "gallery": [
+    {
+      "image": "assets/images/island-home-1.jpg",
+      "title": "Stilt House in the Pacific",
+      "description": "A traditional island home built on stilts to protect it from tides and floods."
+    },
+    {
+      "image": "assets/images/island-home-2.jpg",
+      "title": "Caribbean Coastal Home",
+      "description": "A wooden house with large windows that allows natural ventilation from the sea breeze."
+    },
+    {
+      "image": "assets/images/island-home-3.jpg",
+      "title": "Bamboo Island Cabin",
+      "description": "A small bamboo cabin that uses local materials to reduce environmental impact."
+    },
+    {
+      "image": "assets/images/island-home-4.jpg",
+      "title": "Isla Venado Community House",
+      "description": "A traditional coastal home from Isla Venado, Costa Rica. These homes are part of a local cooperative that manages community services and promote sustainable development on the island."
+    },
+    {
+      "image": "assets/images/island-home-5.jpg",
+      "title": "Cliffside Island House",
+      "description": "A house built on rock to keep it safe from waves and to take advantage of the view."
+    },
+    {
+      "image": "assets/images/island-home-6.jpg",
+      "title": "Solar-Powered Beach House",
+      "description": "A modern island home that uses solar panels on the roof for most of its electricity."
+    }
+  ]
+}
